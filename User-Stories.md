@@ -40,101 +40,83 @@
 
 ---
 
-- FauxTasks
+- FauxNotes
 
-  - Create Tasks
+  - Create Notes
 
-  - As a logged in user, I want to be able to post new tasks.
+  - As a logged in user, I want to be able to post new notes.
 
-    - When I'm on the /new-task page:
-    - I can write and submit a new task.
-      - So that I can organize my tasks and lists.
+    - When I'm on the /new/notes page:
+    - I can write and submit a new note.
+      - So that I can organize my notes and books.
 
-  - Displaying Tasks
+  - Displaying Notes
 
-  - As a logged in or logged out user, I want to be able to view a selection of the most recent tasks (graphs, bullet points, and detailed description of tasks).
+  - As a logged in or logged out user, I want to be able to view a selection of the most recent notes (description of notes).
 
-    - When I'm on the /tasks page:
-    - I can view the ten most recently posted tasks.
-      - So that I can create and assign tasks.
+    - When I'm on the /notes page:
+    - I can view the notes container in the owner book.
+      - So that I can create and read notes.
 
-  - Updating Tasks
+  - Updating notes
 
-  - As a logged in user, I want to be able to edit my tasks by clicking an Edit button associated tasks appear.
+  - As a logged in user, I want to be able to edit my notes by clicking an Edit button associated with description appear.
 
-    - When I'm on the /tasks, /tasks/:id, or /users/:id/tasks pages:
-    - I can click "Edit" to make permanent changes to tasks I have created.
-      - So that I can fix any errors I make in my tasks.
+    - When I'm on the /notes, /notes/:id, or /users/:id/notes pages:
+    - I can click "Edit" to make permanent changes to notes I have created.
+      - So that I can fix any errors I make in my notes.
 
   - Deleting Tasks
 
-  - As a logged in user, I want to be able to delete my tasks by clicking a Delete button associated with the tasks anywhere that tasks appear.
-    - When I'm on the /tasks, /tasks/:id, or /users/:id/tasks pages:
-    - I can click "Delete" to permanently delete tasks I have created.
+  - As a logged in user, I want to be able to delete my notes by clicking a Delete button associated with the notes anywhere that notes appear.
+    - When I'm on the /notes, /notes/:id, or /users/:id/notes pages:
+    - I can click "Delete" to permanently delete notes I have created.
 
-- FauxLists
+- FauxBooks
 
-  - Create Lists
+  - Create Books
 
-  - As a logged in user, I want to be able to post new lists.
+  - As a logged in user, I want to be able to post new books.
 
-    - When I'm on the /new-list page:
-    - I can write and submit a new lsit.
-      - So that I can organize my lists.
+    - When I'm on the /new-books page:
+    - I can write and submit a new book.
+      - So that I can organize my books.
 
-  - Displaying Lists
+  - Displaying Books
 
-  - As a logged in or logged out user, I want to be able to view a selection of the most recent lists.
+  - As a logged in or logged out user, I want to be able to view a selection of the most recent books.
 
-    - When I'm on the /lists page:
-    - I can view the ten most recently posted lists.
-      - So that I can create and new lists.
+    - When I'm on the /bookspage:
+    - I can view the ten most recently posted books.
+      - So that I can create and new books.
 
   - Updating Lists
 
-  - As a logged in user, I want to be able to edit my lists by clicking an Edit button associated with the lists.
+  - As a logged in user, I want to be able to edit my books by clicking an Edit button associated with the book.
 
-    - When I'm on the /lists, /lists/:id, or /users/:id/lists pages:
-    - I can click "Edit" to make permanent changes to lists I have created.
-      - So that I can fix any errors I make in my lists.
+    - When I'm on the /books, /books/:id, or /users/:id/bookspages:
+    - I can click "Edit" to make permanent changes to books I have created.
+      - So that I can fix any errors I make in my books.
 
   - Deleting List
 
-  - As a logged in user, I want to be able to delete my lists by clicking a Delete button associated with the tasks anywhere that tasks appear.
-    - When I'm on the /lists, /lists/:id, or /users/:id/lists pages:
-    - I can click "Delete" to permanently delete lists I have created.
-  - As a logged in user, if I delete an incomplete list, I want to be informed.
+  - As a logged in user, I want to be able to delete my lists by clicking a Delete button associated with the notes anywhere that note appear.
+    - When I'm on the /books, /books/:id, or /users/:id/books pages:
+    - I can click "Delete" to permanently delete books I have created.
+  - As a logged in user, if I delete an incomplete book, I want to be informed.
 
   - List Summary
 
-  - As a logged in user, I want to be able to view a detailed summary of the number of tasks on a list.
-
-    - When I'm on the /lists/:id/summary pages:
-    - I want to be able to view a summary including the remaining amount of time for all incomplete tasks.
-    - I want to be able to view a percentage of list completion.
-
-  - Search
-
-  - As a logged in user, I want to type in a keyword and able to see relevant tasks.
-
-    - When I'm on the /, /lists/:id pages:
-    - I want to be able to view the remaining amount of time for my searched tasks.
-    - I want to be able to filter my result
-      - by date
-      - by name
-      - by priority
-      - by list
-      - by user
-      - by multiple filters
+  - As a logged in user, I want to be able to view a detailed summary of the number of books on a list.
 
   - Demo Button
 
     - As a demo user, I want to have full access to the functionalities to demo test.
       - When I'm on the appropriate route:
         - I want to be able to:
-          - create tasks
-          - create lists
-          - delete tasks and lists
-          - search through my lists
+          - create notes
+          - create books
+          - delete notes and books
+          - search through my books
           - filter the search results
-          - see a summary of my lists
+          - see a summary of my books
